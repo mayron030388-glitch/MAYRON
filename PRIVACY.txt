@@ -1,0 +1,13 @@
+MAYRON Privacy Notes (initial version)
+
+The current MAYRON tools are designed to run in the user's browser. Text entered into
+these tools is processed locally by the page and is not intentionally sent to MAYRON
+servers. MAYRON currently has no backend, accounts, database, or analytics.
+
+When hosted, the hosting provider may collect standard technical logs (such as IP
+address, request time, and browser details) as part of hosting. Review the host's
+privacy documentation and configure privacy-conscious settings before launch.
+
+This notice describes the current static prototype and is not legal advice. If new
+features, analytics, ads, forms, or server processing are added, this notice must
+be updated before launch.
